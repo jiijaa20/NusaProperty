@@ -1,180 +1,130 @@
-<!DOCTYPE html>
-<html lang="id">
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <!-- Navbar -->
+    <div class="container-hero">
+        <div class="hero">
+            <!-- navbar text -->
+            <nav class="navbar navbar-expand-lg pt-5">
+                <div class="container">
+                    <a class="navbar-brand" href="#">
+                        <i class="fa-regular fa-house"></i>
+                        <span class="brand-name">NusaProperti</span>
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="#">Beranda</a>
+                        </li>
+                        <li class="nav-item">
+                        <a class="nav-link" href="#">Property</a>
+                        </li>
+                        <li class="nav-item">
+                        <a class="nav-link" href="#">Tentang Kami</a>
+                        </li>
+                        <li class="nav-item">
+                        <a class="nav-link" href="#">Kontak</a>
+                        </li>
+                    </ul>
+                    </div>
+                </div>
+                </nav>
 
+            <!-- hero content -->
+             <div class="hero-content d-flex justify-content-center flex-column">
+                <h1 class="hero-title">
+                    Temukan Properti <br>
+                    <span>Impian Anda</span>
 
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Jelajahi tiga properti pilihan bersama NusaProperti.">
-  <title>Latihan Properti — NusaProperti</title>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css">
-  <link rel="stylesheet" href="style.css">
-  
-</head>
-
-
-<body>
-  <div class="page">
-    <header class="topbar">
-      <a class="brand" href="index.html" aria-label="NusaProperti — kembali ke beranda">
-        <span class="brand-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-            stroke-linejoin="round">
-            <path d="M3 9.5L12 3l9 6.5"></path>
-            <path d="M19 13v6a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-6"></path>
-            <path d="M9 21v-6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v6"></path>
-          </svg>
-        </span>
-        NusaProperti
-      </a>
-      <a class="contact-link" href="index.html#contacts">Hubungi Kami</a>
-    </header>
-
-
-    <main>
-      <section class="intro" aria-labelledby="page-title">
-        <span class="eyebrow">Koleksi Properti</span>
-        <h1 id="page-title">Temukan hunian yang terasa seperti rumah</h1>
-        <p>
-          Pilihan rumah dan vila di lokasi strategis, dikurasi untuk membantu Anda menemukan tempat yang sesuai dengan
-          kebutuhan dan gaya hidup.
-        </p>
-      </section>
-
-
-      <section class="property-slider swiper mySwiper" aria-label="Tiga properti pilihan">
-        <div class="swiper-wrapper">
-        <article class="property-card swiper-slide">
-          <div class="card-image-wrap">
-            <img class="card-image" src="assets/property-1.jpg"
-              alt="Vila modern dengan kolam renang dan pemandangan laut" loading="lazy">
-            <span class="badge">Unggulan</span>
-          </div>
-          <div class="card-content">
-            <p class="location">Pantai Indah Kapuk, Jakarta Utara</p>
-            <h2 class="property-name">Vila Samudra</h2>
-            <div class="specs">
-              <span>4 kamar tidur</span>
-              <span>2 kamar mandi</span>
-            </div>
-            <div class="price-row">
-              <span class="price-label">Harga properti</span>
-              <span class="price">Rp 8,5 M</span>
-            </div>
-          </div>
-        </article>
-
-
-        <article class="property-card swiper-slide">
-          <div class="card-image-wrap">
-            <img class="card-image" src="assets/property-2.jpg"
-              alt="Rumah modern dengan halaman hijau di Bandung" loading="lazy">
-            <span class="badge">Populer</span>
-          </div>
-          <div class="card-content">
-            <p class="location">Setiabudi, Bandung</p>
-            <h2 class="property-name">Rumah Setiabudi</h2>
-            <div class="specs">
-              <span>3 kamar tidur</span>
-              <span>2 kamar mandi</span>
-            </div>
-            <div class="price-row">
-              <span class="price-label">Harga properti</span>
-              <span class="price">Rp 4,2 M</span>
-            </div>
-          </div>
-        </article>
-
-
-        <article class="property-card swiper-slide">
-          <div class="card-image-wrap">
-            <img class="card-image" src="assets/property-4.jpg" alt="Vila minimalis di tengah suasana hijau"
-              loading="lazy">
-            <span class="badge">Terverifikasi</span>
-          </div>
-          <div class="card-content">
-            <p class="location">Canggu, Kabupaten Badung, Bali</p>
-            <h2 class="property-name">Vila Cemara</h2>
-            <div class="specs">
-              <span>3 kamar tidur</span>
-              <span>1 kamar mandi</span>
-            </div>
-            <div class="price-row">
-              <span class="price-label">Harga properti</span>
-              <span class="price">Rp 3,75 M</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="property-card swiper-slide">
-          <div class="card-image-wrap">
-            <img class="card-image" src="assets/property-5.jpg" alt="Vila minimalis di tengah suasana hijau"
-              loading="lazy">
-            <span class="badge">Terverifikasi</span>
-          </div>
-          <div class="card-content">
-            <p class="location">Canggu, Kabupaten Badung, Bali</p>
-            <h2 class="property-name">Vila Cemara</h2>
-            <div class="specs">
-              <span>3 kamar tidur</span>
-              <span>1 kamar mandi</span>
-            </div>
-            <div class="price-row">
-              <span class="price-label">Harga properti</span>
-              <span class="price">Rp 3,75 M</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="property-card swiper-slide">
-          <div class="card-image-wrap">
-            <img class="card-image" src="assets/property-6.jpg" alt="Vila minimalis di tengah suasana hijau"
-              loading="lazy">
-            <span class="badge">Terverifikasi</span>
-          </div>
-          <div class="card-content">
-            <p class="location">Canggu, Kabupaten Badung, Bali</p>
-            <h2 class="property-name">Vila Cemara</h2>
-            <div class="specs">
-              <span>3 kamar tidur</span>
-              <span>1 kamar mandi</span>
-            </div>
-            <div class="price-row">
-              <span class="price-label">Harga properti</span>
-              <span class="price">Rp 3,75 M</span>
-            </div>
-          </div>
-        </article>
-
+                    <p class="hero-subtitle">
+                        NusaProperti membantu anda menemukan hunian dan
+                        peluang investasi yang tepat untuk masa depan.
+                        Jelajahi pilihan properti unggulan di berbagai kota
+                        di Indonesia bersama tim profesional kami. 
+                    </p>
+                </h1>
+             </div>
         </div>
-        <div class="swiper-pagination" aria-label="Pilih slide"></div>
-      </section>
 
+            <!-- tentang kami -->
+              <div class="sec-container">
+                <div class="row">
+                    <div class="col">
+                    <img src="assets/feature-house.jpg" class="rounded-4" alt="" width="600">
+                    </div>
+                    <div class="col">
+                    <div class="col-text">
+                        <h3 class="col-title">Mitra Terpercaya <br>
+                        untuk Properti Anda</h3>
 
-      <p class="page-note">Informasi harga dan ketersediaan dapat berubah. Hubungi tim kami untuk detail terbaru.</p>
-    </main>
-  </div>
+                        <p class="col-subtitle">NusaProperti adalah mitra konsultasi properti yang membantu Anda menemukan hunian, ruang usaha, maupun aset investasi yang sesuai kebutuhan. Kami mengenal karakter setiap kawasan dan membantu Anda memahami pilihan yang tersedia sebelum mengambil keputusan.
+                        </p>
+                        <p class="col-subtitle">Pendampingan kami mencakup konsultasi kebutuhan, peninjauan properti, pembahasan harga, hingga proses transaksi. Setiap informasi disampaikan dengan jelas agar Anda dapat melangkah dengan lebih yakin, baik saat membeli, menjual, menyewakan, maupun mengembangkan properti.
+                        </p>
 
-  
+                        <div class="list-col">
+                                <p><i class="icon fa-solid fa-check"></i> Konsultasi sesuai kebutuhan dan anggaran</p>
+                                <p><i class="icon fa-solid fa-check"></i> Informasi properti dan harga yang transparan</p>
+                                <p><i class="icon fa-solid fa-check"></i> Pendampingan profesional dari awal hingga transaksi</p>
+                        </div>
+                        <button class="btn-lihat">Lihat Properti <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                    </div>
+                </div>
+            </div>
+            <!-- kontak -->
+             <div class="kontak-container">
+                <h3 class="kontak-title">Mari Bicarakan Kebutuhan Properti Anda</h3>
+                <p class="kontak-subtitle">Hubungi tim NusaProperti untuk berkonsultasi tentang hunian, properti komersial, atau peluang invetasi.</p>
+                <div class="kontak-row">
+                    <div class="col">
+                        <div class="card" style="width: 18rem;">
+                        <div class="card-body">
+                            <div class="icon-kontak"><i class="fa-regular fa-envelope"></i></div>
+                            <h6 class="card-subtitle mb-2">Email</h6>
+                            <p class="card-text">Kirim pertanyaan kebutuhan properti Anda.</p>
+                            <p class="card-desc">halo@nusaproperti.com</p>
+                        </div>
+                        </div> 
+                    </div>
+                    <div class="col">
 
-  <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
-
-  <script>
-        var swiper = new Swiper('.mySwiper', {
-        slidesPerView: 3,
-        spaceBetween: 30,
-        loop: true,
-        pagination: {
-          el: '.swiper-pagination',
-          clickable: true,
-        },
-        navigation: {
-          nextEl: '.swiper-button-next',
-          prevEl: '.swiper-button-prev',
-        },
-      });
-  </script>
-</body>
-
-
+                    </div>
+                    <div class="col">
+                        
+                    </div>
+                </div>
+                </div>     
+                
+            <!-- Footer -->
+             <div class="container text-center">
+                <div class="row">
+                    <div class="col">
+                    Column
+                    </div>
+                    <div class="col">
+                    Column
+                    </div>
+                    <div class="col">
+                    Column
+                    </div>
+                    <div class="col">
+                    Column
+                    </div>
+                </div>
+                </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+  </body>
 </html>
